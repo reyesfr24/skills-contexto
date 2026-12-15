@@ -19,8 +19,7 @@ sabe de ella.
 Mientras se trabaja, `retomar` mantiene al día la lista de pendientes del
 documento. Al terminar la tarea lo borra, siempre con confirmación previa.
 
-Cada proyecto tiene un solo documento de traspaso: si ya existe, `/traspaso` lo
-sobrescribe. Para que no acabe en el repositorio del proyecto, añade
+Cada proyecto tiene un solo documento de traspaso: si ya existe y es de la misma tarea, `/traspaso` lo actualiza; si es de otra, avisa antes de sobrescribirlo. Para que no acabe en el repositorio del proyecto, añade
 `.claude/traspaso/` a su `.gitignore`.
 
 ## Instalación
