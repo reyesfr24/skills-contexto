@@ -28,6 +28,7 @@ Bugs encontrados, cosas que no funcionaron, peculiaridades del código, comandos
 Los archivos que hay que leer primero para retomar, con una línea de por qué.
 
 Reglas:
+- Si ya existe `TRASPASO.md`, léelo antes de escribir. Si es de esta misma tarea, conserva las decisiones, las trampas y lo hecho que sigan siendo válidos, y actualiza el resto. Si es de otra tarea, avísame antes de sobrescribirlo.
 - Escribe para alguien que NO ha visto esta conversación.
 - Sé concreto: rutas, nombres de funciones, comandos. Nada de "lo que hablamos".
 - No copies bloques grandes de código: referencia el archivo y la línea.
