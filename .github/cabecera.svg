@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
+<title id="t">guardar-contexto y cargar-contexto</title>
+<desc id="d">Una conversación con el contexto casi lleno se guarda en un documento de la tarea, y una conversación nueva lo carga con el contexto casi vacío.</desc>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.f{stroke-dasharray:3 11;animation:f 1.4s linear infinite}
+@keyframes f{to{stroke-dashoffset:-28}}
+@media (prefers-reduced-motion:reduce){.f{animation:none}}
+</style>
+<rect width="1200" height="500" rx="20" fill="#12211f"/>
+<text x="64" y="88" class="s" font-size="44" font-weight="700" fill="#f4efe2">Cambia de conversación, no de tarea</text>
+<text x="64" y="128" class="s" font-size="22" fill="#a9bdb6">Dos skills para que tu agente siga donde lo dejó, con el contexto limpio</text>
+
+<rect x="64" y="184" width="312" height="216" rx="12" fill="#1b302c" stroke="#35524b" stroke-width="1.5"/>
+<text x="86" y="217" class="s" font-size="16" fill="#a9bdb6">Contexto</text><text x="354" y="217" text-anchor="end" class="m" font-size="16" font-weight="700" fill="#f08a5d">96 %</text>
+<rect x="86" y="230" width="268" height="8" rx="4" fill="#12211f"/><rect x="86" y="230" width="257" height="8" rx="4" fill="#f08a5d"/>
+<rect x="206" y="260" width="148" height="9" rx="4.5" fill="#7f9d93"/>
+<rect x="86" y="278" width="236" height="9" rx="4.5" fill="#48685f"/>
+<rect x="86" y="296" width="190" height="9" rx="4.5" fill="#48685f"/>
+<rect x="236" y="314" width="118" height="9" rx="4.5" fill="#7f9d93"/>
+<rect x="86" y="332" width="250" height="9" rx="4.5" fill="#48685f"/>
+<rect x="86" y="350" width="214" height="9" rx="4.5" fill="#48685f"/>
+<rect x="86" y="368" width="162" height="9" rx="4.5" fill="#48685f"/>
+<text x="220" y="440" text-anchor="middle" class="m" font-size="20" font-weight="600" fill="#f4efe2">guardar-contexto</text>
+<rect x="824" y="184" width="312" height="216" rx="12" fill="#1b302c" stroke="#35524b" stroke-width="1.5"/>
+<text x="846" y="217" class="s" font-size="16" fill="#a9bdb6">Contexto</text><text x="1114" y="217" text-anchor="end" class="m" font-size="16" font-weight="700" fill="#7fd1a8">4 %</text>
+<rect x="846" y="230" width="268" height="8" rx="4" fill="#12211f"/><rect x="846" y="230" width="11" height="8" rx="4" fill="#7fd1a8"/>
+<rect x="846" y="260" width="176" height="9" rx="4.5" fill="#7fd1a8"/>
+<text x="980" y="440" text-anchor="middle" class="m" font-size="20" font-weight="600" fill="#f4efe2">cargar-contexto</text>
+<path class="f" d="M392 292H466" stroke="#f2c14e" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M466 282l12 10-12 10" stroke="#f2c14e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path class="f" d="M722 292H796" stroke="#f2c14e" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M796 282l12 10-12 10" stroke="#f2c14e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M508 184h148l36 36v168a12 12 0 0 1-12 12H508a12 12 0 0 1-12-12V196a12 12 0 0 1 12-12z" fill="#f4efe2"/><path d="M656 184v24a12 12 0 0 0 12 12h24z" fill="#d5ccb6"/>
+<text x="518" y="236" class="m" font-size="16" fill="#b0762a" font-weight="700">##</text><text x="546" y="236" class="m" font-size="16" fill="#23332f">Objetivo</text>
+<text x="518" y="263" class="m" font-size="16" fill="#b0762a" font-weight="700">##</text><text x="546" y="263" class="m" font-size="16" fill="#23332f">Decisiones</text>
+<text x="518" y="290" class="m" font-size="16" fill="#b0762a" font-weight="700">##</text><text x="546" y="290" class="m" font-size="16" fill="#23332f">Hecho</text>
+<text x="518" y="317" class="m" font-size="16" fill="#b0762a" font-weight="700">##</text><text x="546" y="317" class="m" font-size="16" fill="#23332f">Estado actual</text>
+<text x="518" y="344" class="m" font-size="16" fill="#b0762a" font-weight="700">##</text><text x="546" y="344" class="m" font-size="16" fill="#23332f">Pendiente</text>
+<text x="518" y="371" class="m" font-size="16" fill="#b0762a" font-weight="700">##</text><text x="546" y="371" class="m" font-size="16" fill="#23332f">Trampas</text>
+<text x="594" y="440" text-anchor="middle" class="m" font-size="20" font-weight="600" fill="#f2c14e">mi-tarea.md</text></svg>

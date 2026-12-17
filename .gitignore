@@ -1,0 +1,9 @@
+# Esta carpeta es ~/.claude/skills, donde hay también skills de terceros.
+# Se ignora todo salvo lo que se indica aquí. Para subir otra skill, añade su línea.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/LICENSE
+!/guardar-contexto/
+!/cargar-contexto/
